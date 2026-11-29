@@ -464,6 +464,12 @@
   width: min(1560px, calc(100vw - 2rem), calc((100svh - 11rem) * 4096 / 2076));
 }
 
+/* Figma frame 9 is 15143×5135. Size the dialog from that ratio so the plate
+   stays wide and the Close bar sits above it. */
+.b9-fit {
+  width: min(calc(100vw - 2rem), calc((100svh - 11rem) * 15143 / 5135));
+}
+
 @media (max-width: 860px) {
   .prototype-open {
     padding: 0.55rem 0.4rem;

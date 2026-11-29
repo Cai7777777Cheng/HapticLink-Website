@@ -839,16 +839,8 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-11/board-11-plate.webp",
     "widths": [
       {
-        "src": "board-11/board-11-plate-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/board-11-plate-1200.webp",
-        "width": 1200
-      },
-      {
         "src": "board-11/board-11-plate.webp",
-        "width": 3840
+        "width": 10132
       }
     ]
   }

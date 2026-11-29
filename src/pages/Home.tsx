@@ -224,13 +224,13 @@ export function Home() {
         <Board7Scene />
       </section>
 
+      <section className="band" aria-label="Haptic Wristband">
+        <Board12Scene />
+      </section>
+
       <section className="band teaser-row" aria-label="Design process and hardware feasibility">
         <Board8Prompt />
         <Board9Prompt />
-      </section>
-
-      <section className="band">
-        <Board12Scene />
       </section>
 
       <section className="band">
