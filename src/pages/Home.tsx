@@ -332,6 +332,20 @@ export function Home() {
           </div>
         </div>
       </section>
+
+      <section className="next-work" aria-label="Next">
+        <p className="next-work-title">Next</p>
+        <a className="next-work-link" href="https://cai7777777cheng.github.io/Coralra-website/">
+          <div className="next-work-frame">
+            <img
+              src={asset('coralra-hero.jpg')}
+              alt="Coralra"
+              width={3840}
+              height={1946}
+            />
+          </div>
+        </a>
+      </section>
     </main>
   )
 }
