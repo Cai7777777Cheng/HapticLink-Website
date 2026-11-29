@@ -31,11 +31,15 @@ function HoverPlate({
   plate,
   layers,
   children,
+  width = 3840,
+  height = 1947,
 }: {
   dir: string
   plate: string
   layers: PlateLayer[]
   children?: ReactNode
+  width?: number
+  height?: number
 }) {
   return (
     <div className="stage hover-plate">
@@ -44,8 +48,8 @@ function HoverPlate({
           className="plate-img"
           {...responsiveImage(`${dir}/${plate}`, plateSizes)}
           alt=""
-          width={3840}
-          height={1947}
+          width={width}
+          height={height}
           loading="lazy"
           decoding="async"
           draggable={false}
@@ -172,5 +176,13 @@ export function Board6Plate() {
 }
 
 export function Board11Plate() {
-  return <HoverPlate dir="board-11" plate="board-11-plate.webp" layers={board11Layers} />
+  return (
+    <HoverPlate
+      dir="board-11"
+      plate="board-11-plate.webp"
+      layers={board11Layers}
+      width={4096}
+      height={2076}
+    />
+  )
 }
