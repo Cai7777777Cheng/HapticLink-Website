@@ -181,8 +181,8 @@ export function Board11Plate() {
       dir="board-11"
       plate="board-11-plate.webp"
       layers={board11Layers}
-      width={4096}
-      height={2076}
+      width={10132}
+      height={5135}
     />
   )
 }
