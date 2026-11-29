@@ -198,20 +198,15 @@ main:has(.next-work) { padding-bottom: 0; }
   margin-top: 7.5rem;
 }
 .next-work-title {
-  z-index: 2;
   pointer-events: none;
   text-align: center;
   letter-spacing: 0.04em;
   color: #111;
   margin: 0;
-  padding: 0 1.25rem;
+  padding: 0 1.25rem 1rem;
   font-family: var(--chrome);
   font-size: 0.95rem;
   font-weight: 500;
-  position: absolute;
-  top: 2.5%;
-  left: 0;
-  right: 0;
 }
 .next-work-link {
   color: inherit;
