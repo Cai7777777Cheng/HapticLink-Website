@@ -246,8 +246,8 @@ export const board6SwitchCover = {
 } as const
 
 /**
- * Board 6 pixel titles. Node boxes from the 10131.697 × 5135 frame, mapped
- * onto the 3840 × 1947 plate. Game category and Targret are a few pixels
+ * Board 6 pixel titles. Node boxes from the 10131.697 × 5135 frame.
+ * Game category and Targret are a few pixels
  * taller than the 186px em box so the g/y descenders are in the overlay
  * instead of left behind on the plate.
  */

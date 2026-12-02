@@ -160,6 +160,7 @@ function PlatePhoto({ src, alt }: { src: string; alt: string }) {
         width={3400}
         height={1723}
         loading="lazy"
+        fetchPriority="low"
         decoding="async"
       />
     </FadeIn>
@@ -282,6 +283,7 @@ export function Home() {
                   height={step.titleImage.height}
                   alt={step.title}
                   loading="lazy"
+                  fetchPriority="low"
                   decoding="async"
                 />
               </h3>
@@ -297,6 +299,7 @@ export function Home() {
                     height={photo.height}
                     alt={photo.alt}
                     loading="lazy"
+                    fetchPriority="low"
                     decoding="async"
                     style={
                       'objectPosition' in photo
@@ -326,6 +329,7 @@ export function Home() {
                 height={1946}
                 alt="Exploded View. Wristband layers: Cushioned rubber, Velcro, Skin-friendly fabric, Fiber wire & components, Anti-slip rubber, Position Protrusions. Headband layers: Rubber Surface, Touching sensor, Vibrating components, Wrapping fiber wires, Waving strings, Skin-friendly fabric."
                 loading="lazy"
+                fetchPriority="low"
                 decoding="async"
               />
             </FadeIn>
@@ -342,6 +346,9 @@ export function Home() {
               alt="Coralra"
               width={3840}
               height={1946}
+              loading="lazy"
+              decoding="async"
+              fetchPriority="low"
             />
           </div>
         </a>

@@ -123,10 +123,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-6/img-wukong.webp",
     "widths": [
       {
-        "src": "board-6/img-wukong-480.webp",
-        "width": 480
-      },
-      {
         "src": "board-6/img-wukong-800.webp",
         "width": 800
       },
@@ -207,14 +203,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-6/card-platform-research.webp",
     "widths": [
       {
-        "src": "board-6/card-platform-research-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-6/card-platform-research-800.webp",
-        "width": 800
-      },
-      {
         "src": "board-6/card-platform-research-1200.webp",
         "width": 1200
       },
@@ -227,14 +215,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
   "board-6/card-interview-tsuji.png": {
     "src": "board-6/card-interview-tsuji.webp",
     "widths": [
-      {
-        "src": "board-6/card-interview-tsuji-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-6/card-interview-tsuji-800.webp",
-        "width": 800
-      },
       {
         "src": "board-6/card-interview-tsuji-1200.webp",
         "width": 1200
@@ -249,14 +229,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-6/card-interview-bear.webp",
     "widths": [
       {
-        "src": "board-6/card-interview-bear-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-6/card-interview-bear-800.webp",
-        "width": 800
-      },
-      {
         "src": "board-6/card-interview-bear-1200.webp",
         "width": 1200
       },
@@ -269,14 +241,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
   "board-6/card-interview-nakane.png": {
     "src": "board-6/card-interview-nakane.webp",
     "widths": [
-      {
-        "src": "board-6/card-interview-nakane-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-6/card-interview-nakane-800.webp",
-        "width": 800
-      },
       {
         "src": "board-6/card-interview-nakane-1200.webp",
         "width": 1200
@@ -300,14 +264,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-11/card-9927.webp",
     "widths": [
       {
-        "src": "board-11/card-9927-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9927-800.webp",
-        "width": 800
-      },
-      {
         "src": "board-11/card-9927-1200.webp",
         "width": 1200
       },
@@ -320,14 +276,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
   "board-11/card-9932.png": {
     "src": "board-11/card-9932.webp",
     "widths": [
-      {
-        "src": "board-11/card-9932-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9932-800.webp",
-        "width": 800
-      },
       {
         "src": "board-11/card-9932-1200.webp",
         "width": 1200
@@ -342,14 +290,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-11/card-9933.webp",
     "widths": [
       {
-        "src": "board-11/card-9933-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9933-800.webp",
-        "width": 800
-      },
-      {
         "src": "board-11/card-9933-1200.webp",
         "width": 1200
       },
@@ -362,14 +302,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
   "board-11/card-9928.png": {
     "src": "board-11/card-9928.webp",
     "widths": [
-      {
-        "src": "board-11/card-9928-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9928-800.webp",
-        "width": 800
-      },
       {
         "src": "board-11/card-9928-1200.webp",
         "width": 1200
@@ -384,14 +316,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-11/card-9931.webp",
     "widths": [
       {
-        "src": "board-11/card-9931-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9931-800.webp",
-        "width": 800
-      },
-      {
         "src": "board-11/card-9931-1200.webp",
         "width": 1200
       },
@@ -404,14 +328,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
   "board-11/card-9934.png": {
     "src": "board-11/card-9934.webp",
     "widths": [
-      {
-        "src": "board-11/card-9934-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9934-800.webp",
-        "width": 800
-      },
       {
         "src": "board-11/card-9934-1200.webp",
         "width": 1200
@@ -426,14 +342,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-11/card-9929.webp",
     "widths": [
       {
-        "src": "board-11/card-9929-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9929-800.webp",
-        "width": 800
-      },
-      {
         "src": "board-11/card-9929-1200.webp",
         "width": 1200
       },
@@ -447,14 +355,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-11/card-9930.webp",
     "widths": [
       {
-        "src": "board-11/card-9930-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9930-800.webp",
-        "width": 800
-      },
-      {
         "src": "board-11/card-9930-1200.webp",
         "width": 1200
       },
@@ -467,14 +367,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
   "board-11/card-9935.png": {
     "src": "board-11/card-9935.webp",
     "widths": [
-      {
-        "src": "board-11/card-9935-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-11/card-9935-800.webp",
-        "width": 800
-      },
       {
         "src": "board-11/card-9935-1200.webp",
         "width": 1200
@@ -805,14 +697,6 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-15.webp",
     "widths": [
       {
-        "src": "board-15-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-15-1200.webp",
-        "width": 1200
-      },
-      {
         "src": "board-15.webp",
         "width": 3840
       }
@@ -822,16 +706,12 @@ export const imageVariants: Record<string, { src: string; widths: { src: string;
     "src": "board-6/board-6-plate.webp",
     "widths": [
       {
-        "src": "board-6/board-6-plate-480.webp",
-        "width": 480
-      },
-      {
-        "src": "board-6/board-6-plate-1200.webp",
-        "width": 1200
+        "src": "board-6/board-6-plate-2560.webp",
+        "width": 2560
       },
       {
         "src": "board-6/board-6-plate.webp",
-        "width": 3840
+        "width": 10132
       }
     ]
   },

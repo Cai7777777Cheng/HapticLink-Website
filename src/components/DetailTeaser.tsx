@@ -5,6 +5,16 @@ import { overlayMotion } from '../overlayLayout.ts'
 
 const asset = (file: string) => `${import.meta.env.BASE_URL}${file}`
 
+function prefetchImage(file: string) {
+  const href = asset(file)
+  if (document.head.querySelector(`link[rel="prefetch"][href="${href}"]`)) return
+  const link = document.createElement('link')
+  link.rel = 'prefetch'
+  link.as = 'image'
+  link.href = href
+  document.head.appendChild(link)
+}
+
 export function DetailTeaser({
   image,
   width,
@@ -13,6 +23,7 @@ export function DetailTeaser({
   dialogLabel,
   buttonLabel,
   dialogClassName,
+  prefetch,
   children,
 }: {
   image: string
@@ -22,13 +33,14 @@ export function DetailTeaser({
   dialogLabel: string
   buttonLabel: string
   dialogClassName?: string
+  /** Full dialog plate. Fetched when the button is hovered or focused, so Open does not wait on it. */
+  prefetch?: string
   children: ReactNode
 }) {
   const [open, setOpen] = useState(false)
   const reduce = useReducedMotion()
   const closeRef = useRef<HTMLButtonElement>(null)
   const openRef = useRef<HTMLButtonElement>(null)
-
   useEffect(() => {
     if (!open) return
     const previous = document.body.style.overflow
@@ -50,8 +62,23 @@ export function DetailTeaser({
   return (
     <>
       <div className="prototype-frame">
-        <img src={asset(image)} width={width} height={height} alt={alt} decoding="async" />
-        <button ref={openRef} type="button" className="prototype-open" onClick={() => setOpen(true)}>
+        <img
+          src={asset(image)}
+          width={width}
+          height={height}
+          alt={alt}
+          loading="lazy"
+          decoding="async"
+          fetchPriority="low"
+        />
+        <button
+          ref={openRef}
+          type="button"
+          className="prototype-open"
+          onClick={() => setOpen(true)}
+          onPointerEnter={() => prefetch && prefetchImage(prefetch)}
+          onFocus={() => prefetch && prefetchImage(prefetch)}
+        >
           {buttonLabel}
         </button>
       </div>

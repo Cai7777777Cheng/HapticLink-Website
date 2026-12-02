@@ -15,6 +15,7 @@ export function Board9Plate() {
       height={board9PlateSize.height}
       alt="Hardware feasibility board covering detail output, technology reference, stretchable headband and wristband refinement, and the Arduino test."
       decoding="async"
+      fetchPriority="high"
       draggable={false}
     />
   )
@@ -23,13 +24,14 @@ export function Board9Plate() {
 export function Board9Prompt() {
   return (
     <DetailTeaser
-      image="board-9/hardware-teaser.png"
+      image="board-9/hardware-teaser.webp"
       width={3749}
       height={2069}
       alt="Hardware test collage: a circular LED ring around an Arduino and breadboards, with two angled views marked in orange."
       dialogLabel="Hardware Feasibility Test"
       buttonLabel="see technic details"
       dialogClassName="b9-fit"
+      prefetch="board-9/board-9-plate.png"
     >
       <Board9Plate />
     </DetailTeaser>
