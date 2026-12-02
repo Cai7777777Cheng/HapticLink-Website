@@ -11,6 +11,7 @@ export function Board8Prompt() {
       dialogLabel="Concept Development"
       buttonLabel="see design process"
       dialogClassName="b8-fit"
+      prefetch="board-8/board-8-plate.png"
     >
       <Board8Plate />
     </DetailTeaser>

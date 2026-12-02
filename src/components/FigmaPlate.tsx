@@ -33,6 +33,8 @@ function HoverPlate({
   children,
   width = 3840,
   height = 1947,
+  plateLoading = 'lazy',
+  platePriority = 'low',
 }: {
   dir: string
   plate: string
@@ -40,6 +42,8 @@ function HoverPlate({
   children?: ReactNode
   width?: number
   height?: number
+  plateLoading?: 'eager' | 'lazy'
+  platePriority?: 'high' | 'low' | 'auto'
 }) {
   return (
     <div className="stage hover-plate">
@@ -50,7 +54,8 @@ function HoverPlate({
           alt=""
           width={width}
           height={height}
-          loading="lazy"
+          loading={plateLoading}
+          fetchPriority={platePriority}
           decoding="async"
           draggable={false}
         />
@@ -66,6 +71,7 @@ function HoverPlate({
               width={layer.width}
               height={layer.height}
               loading="lazy"
+              fetchPriority="low"
               decoding="async"
               draggable={false}
             />
@@ -114,6 +120,7 @@ function Board6Titles() {
         width={title.width}
         height={title.height}
         loading="lazy"
+        fetchPriority="low"
         decoding="async"
         draggable={false}
       />
@@ -133,6 +140,7 @@ function Board6SwitchCover() {
         width={board6SwitchCover.width}
         height={board6SwitchCover.height}
         loading="lazy"
+        fetchPriority="low"
         decoding="async"
         draggable={false}
       />
@@ -172,6 +180,8 @@ export function Board6Plate() {
       layers={board6Layers}
       width={10132}
       height={5135}
+      plateLoading="eager"
+      platePriority="high"
     >
       <Board6Titles />
       <Board6SwitchCover />

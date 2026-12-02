@@ -102,6 +102,7 @@ function Photo({
       width={width}
       height={height}
       loading="lazy"
+      fetchPriority="low"
       decoding="async"
       draggable={false}
     />

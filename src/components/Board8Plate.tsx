@@ -9,6 +9,7 @@ export function Board8Plate() {
       height={2076}
       alt="Concept Development board for the direction headband and distance wristband, including concept studies, hardware problems, material reference, and final refinement notes."
       decoding="async"
+      fetchPriority="high"
       draggable={false}
     />
   )
