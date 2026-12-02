@@ -166,7 +166,13 @@ function Board6Labels() {
 
 export function Board6Plate() {
   return (
-    <HoverPlate dir="board-6" plate="board-6-plate.webp" layers={board6Layers}>
+    <HoverPlate
+      dir="board-6"
+      plate="board-6-plate.webp"
+      layers={board6Layers}
+      width={10132}
+      height={5135}
+    >
       <Board6Titles />
       <Board6SwitchCover />
       <Board6Labels />
